@@ -29,18 +29,10 @@ Basically, we need to add an extra check for the `type != 'template'` lines beca
 **Formating**
 *Line number* : *code*
 
-**105**: ```php
-$where = $this->db->prepare("(alias = %s  AND (type != 'template' OR type IS NULL))", array($alias));
-```
+**105**: ``` $where = $this->db->prepare("(alias = %s  AND (type != 'template' OR type IS NULL))", array($alias)); ```
 
-**281**: ```php
-$response = $wpdb->get_row($wpdb->prepare("SELECT * FROM ".RevSliderGlobals::$table_sliders." WHERE (alias = %s AND (type != 'template' OR type IS NULL))", $alias));
-```
+**281**: ``` $response = $wpdb->get_row($wpdb->prepare("SELECT * FROM ".RevSliderGlobals::$table_sliders." WHERE (alias = %s AND (type != 'template' OR type IS NULL))", $alias)); ```
 
-**2795**: ```php
-//$where = "`type` != 'template'";
-```
+**2795**: ``` //$where = "`type` != 'template'"; ```
 
-**2796**: ```php
-$where = "type != 'template' OR type IS NULL";
-```
+**2796**: ``` $where = "type != 'template' OR type IS NULL"; ```
