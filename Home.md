@@ -5,7 +5,7 @@ We inherited the care and feeding of a WordPress site with a most unusual worklo
 
 So we located another hosting company (with significant WordPress experience) which was able to set us up with load-balanced web servers, dedicated MySQL server, and dedicated cache server. The solution was somewhat effective, if not very elegant. Updating the theme, or WordPress itself, required updating each web server individually. And we still had single points of failure in MySQL and cache.
 
-### WordPress VIP<
+### WordPress VIP
 Unable to find what we considered a viable long-term solution from the average hosting company, we turned to the VIP hosting option from WordPress.com. The end result was simply amazing. The data centers could handle whatever we threw at it. Even posts with more than a thousand comments didn't miss a beat. In short, it was simply the best, and best managed, WordPress hosting option we had seen.
 
 But there was a price to be paid. In order to maintain the level of performance and service we received, the WordPress VIP team demanded much from their customers, and rightfully so. Themes had to be updated and rewritten to meet their coding practices and standards. Direct database calls (which shouldn't be present in the first place) had to be converted to use API calls. Custom database tables were expressly forbidden. Even many of the common plug-ins you have grown accustomed to either were not allowed on the platform or had been updated by the WordPress VIP team to be compliant.
